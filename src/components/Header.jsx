@@ -1,4 +1,5 @@
 import './Header.css'
+import { NavLink } from 'react-router-dom'
 
 function Header() {
   return (
@@ -9,8 +10,8 @@ function Header() {
       </header>
       <nav>
         <ul>
-          <li><a href="/">HOME</a></li>
-          <li><a href="/about">ABOUT ME</a></li>
+          <li><NavLink to ="/">HOME</NavLink></li>
+          <li><NavLink to ="/about">ABOUT ME</NavLink></li>
         </ul>
       </nav>
     </div>
