@@ -1,17 +1,15 @@
 import './Header.css'
-import { NavLink } from 'react-router-dom'
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
 
 function Header() {
   return (
     <div className="header-container">
-      <Link to="/">
-      <header className="site-header">
-          <img className="logo" src="/images/logo.svg" alt="My Learning Journal logo" />
-          <h1>My learning journal</h1>
-        
-      </header>
-      </Link>
+  <header className="site-header">
+    <Link to="/" className="site-link">
+      <img className="logo" src="/images/logo.svg" alt="" />
+      <h1>My learning journal</h1>
+    </Link>
+  </header>
       <nav>
         <ul>
           <li><NavLink to ="/">HOME</NavLink></li>

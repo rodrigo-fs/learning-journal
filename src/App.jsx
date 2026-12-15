@@ -8,7 +8,7 @@ import './App.css'
 
 function App() {
   return (
-    <>
+    <div className='app'>
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -16,7 +16,7 @@ function App() {
         <Route path='/post/:id' element={<Post/>} />
       </Routes>
       <Footer />
-    </>
+    </div>
   )
 }
 
