@@ -7,6 +7,7 @@ function Home() {
       {posts.map((post) => (
         <ArticleCard
           key={post.id}
+          id={post.id}
           image={post.image}
           alt={post.alt}
           date={post.date}

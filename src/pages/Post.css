@@ -1,0 +1,19 @@
+.post {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2em 1em;
+}
+
+.post img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.2em;
+  margin: 1em 0;
+}
+
+.post p {
+  margin-bottom: 1em;
+  line-height: 1.5;
+  color: #151515;
+}

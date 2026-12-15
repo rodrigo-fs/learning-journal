@@ -7,6 +7,10 @@ const posts = [
     dateTime: "2026-07-23",
     title: "Blog one",
     summary: "Primeiro texto de exemplo.",
+    content: [
+      "Primeiro parágrafo do post.",
+    "Segundo parágrafo do post.",
+    ]
   },
   {
     id: 2,
@@ -16,6 +20,10 @@ const posts = [
     dateTime: "2026-07-24",
     title: "Blog two",
     summary: "Segundo texto de exemplo.",
+    content: [
+      "Primeiro parágrafo do post.",
+    "Segundo parágrafo do post.",
+    ]
   },
   {
     id: 3,
@@ -25,6 +33,10 @@ const posts = [
     dateTime: "2026-07-25",
     title: "Blog three",
     summary: "Terceiro texto de exemplo.",
+    content: [
+      "Primeiro parágrafo do post.",
+    "Segundo parágrafo do post.",
+    ]
   },
 ]
 

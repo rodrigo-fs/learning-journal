@@ -1,8 +1,9 @@
 import "./ArticleCard.css"
+import { Link } from 'react-router-dom'
 
-export default function ArticleCard({image, alt, dateTime, date, title, summary}){
+export default function ArticleCard({id, image, alt, dateTime, date, title, summary}){
     return (
-    <a href="#" className="article-link">
+    <Link to={`/post/${id}`} className="article-link">
       <article>
         <img src={image} alt={alt} />
         <header>
@@ -11,6 +12,6 @@ export default function ArticleCard({image, alt, dateTime, date, title, summary}
           <p className="article-summary">{summary}</p>
         </header>
       </article>
-    </a>
+    </Link>
   )
 }
